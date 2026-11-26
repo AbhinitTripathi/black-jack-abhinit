@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
+  background-image: url("images/table.webp");
+  background-size: cover;
+  font-weight: bold;
+  font-size: 22px;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 100px;
+}
+
+h1 {
+  color: goldenrod;
+  font-size: 64px;
+}
+
+#message-el {
+  font-style: italic;
+  font-size: 28px;
+}
+
+#cards-el {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  width: 800px;
+  max-width: 95vw;
+  min-height: 260px;
+  margin: 16px 0;
+}
+
+#cards-el img {
+  height: 240px;
+  width: auto;
+  height: clamp(110px, 22vh, 250px);
+}
+
+#sum-el {
+  font-size: 32px;
+}
+
+button {
+  color: #016f32;
+  width: 220px;
+  background: goldenrod;
+  padding: 10px 0;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  margin: 4px 0;
+  cursor: pointer;
+}
